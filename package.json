@@ -1,0 +1,24 @@
+{
+  "name": "restaurant-management",
+  "version": "1.0.0",
+  "description": "Full-stack restaurant management website with orders, reservations, and authentication",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["restaurant", "node", "express", "mongodb", "orders"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+

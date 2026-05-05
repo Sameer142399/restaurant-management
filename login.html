@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Login</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Spice Hub restaurant login">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="styles/auth.css">
+</head>
+<body>
+<div class="auth_page">
+    <div class="auth_background"></div>
+    <div class="auth_overlay"></div>
+
+    <header class="auth_header">
+        <a class="auth_logo" href="index.html">
+            <div>Spice Hub</div>
+            <div>restaurant</div>
+        </a>
+        <a class="auth_home_link" href="index.html">Home</a>
+    </header>
+
+    <main class="auth_shell">
+        <section class="auth_copy">
+            <div class="auth_eyebrow">Reservations, orders, and dining made simple</div>
+            <h1>Welcome to your table.</h1>
+            <p>Sign in to continue with restaurant orders and reservations, or create a new account in a few seconds.</p>
+        </section>
+
+        <section class="auth_panel" aria-label="Account access">
+            <div class="auth_tabs" role="tablist" aria-label="Choose login or registration">
+                <button class="auth_tab active" type="button" data-auth-mode="login">Login</button>
+                <button class="auth_tab" type="button" data-auth-mode="register">Register</button>
+            </div>
+
+            <form id="loginForm" class="auth_form active" data-auth-form="login">
+                <h2>Login</h2>
+                <div class="auth_field">
+                    <label for="loginEmail">Email</label>
+                    <input id="loginEmail" type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="auth_field">
+                    <label for="loginPassword">Password</label>
+                    <input id="loginPassword" type="password" placeholder="Your password" required>
+                </div>
+                <button class="auth_button" type="submit">Login</button>
+            </form>
+
+            <form id="registerForm" class="auth_form" data-auth-form="register">
+                <h2>Create Account</h2>
+                <div class="auth_field">
+                    <label for="registerName">Name</label>
+                    <input id="registerName" type="text" placeholder="Your name" required>
+                </div>
+                <div class="auth_field">
+                    <label for="registerEmail">Email</label>
+                    <input id="registerEmail" type="email" placeholder="you@example.com" required>
+                </div>
+                <div class="auth_field">
+                    <label for="registerPhone">Phone</label>
+                    <input id="registerPhone" type="tel" placeholder="Phone number">
+                </div>
+                <div class="auth_field">
+                    <label for="registerPassword">Password</label>
+                    <input id="registerPassword" type="password" placeholder="At least 6 characters" minlength="6" required>
+                </div>
+                <div class="auth_field">
+                    <label for="registerConfirmPassword">Confirm Password</label>
+                    <input id="registerConfirmPassword" type="password" placeholder="Repeat password" minlength="6" required>
+                </div>
+                <button class="auth_button" type="submit">Register</button>
+            </form>
+
+            <div id="authMessage" class="auth_message" role="status" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <div id="logoutPopup" class="auth_popup" aria-hidden="true">
+        <div class="auth_popup_panel" role="dialog" aria-modal="true" aria-labelledby="logoutPopupTitle">
+            <h2 id="logoutPopupTitle">You have been logged out.</h2>
+            <p>Please login to continue the services</p>
+            <button id="logoutPopupClose" type="button">OK</button>
+        </div>
+    </div>
+</div>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

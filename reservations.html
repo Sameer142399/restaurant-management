@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Reservations</title>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Spice Hub restaurant reservations">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" type="text/css" href="styles/reservations.css">
+</head>
+<body>
+<div class="reservation_page">
+    <div class="reservation_background"></div>
+    <div class="reservation_shade"></div>
+
+    <header class="reservation_header">
+        <a class="reservation_logo" href="index.html">
+            <div>Spice Hub</div>
+            <div>restaurant</div>
+        </a>
+        <nav class="reservation_nav" aria-label="Reservation page navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="orders.html">My Orders</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="reservation_shell">
+        <section class="reservation_copy">
+            <div class="reservation_eyebrow">Choose your table time</div>
+            <h1>Reserve a slot before it fills.</h1>
+            <p>Each time slot accepts only 10 reservations. Full slots close automatically, so guests only book times that are still available.</p>
+        </section>
+
+        <section class="reservation_panel" aria-label="Make a reservation">
+            <h2>Make a Reservation</h2>
+            <form id="reservationPageForm">
+                <div class="reservation_fields">
+                    <div class="reservation_field">
+                        <label for="reservationName">Name</label>
+                        <input id="reservationName" type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="reservation_field">
+                        <label for="reservationPhone">Phone</label>
+                        <input id="reservationPhone" type="tel" placeholder="Phone number" required>
+                    </div>
+                    <div class="reservation_field">
+                        <label for="reservationEmail">Email</label>
+                        <input id="reservationEmail" type="email" placeholder="you@example.com">
+                    </div>
+                    <div class="reservation_field">
+                        <label for="reservationPersons">Persons</label>
+                        <select id="reservationPersons" required>
+                            <option value="" disabled selected>Select persons</option>
+                            <option>1 person</option>
+                            <option>2 persons</option>
+                            <option>3 persons</option>
+                            <option>4 persons</option>
+                            <option>5 persons</option>
+                            <option>6 persons</option>
+                            <option>7 persons</option>
+                            <option>8 persons</option>
+                            <option>9 persons</option>
+                            <option>10 persons</option>
+                        </select>
+                    </div>
+                    <div class="reservation_field full">
+                        <label for="reservationDate">Date</label>
+                        <input id="reservationDate" type="date" required>
+                    </div>
+                </div>
+
+                <input id="reservationTime" type="hidden" required>
+                <div id="slotGrid" class="slot_grid" aria-live="polite"></div>
+                <button id="reservationSubmit" class="reservation_submit" type="submit" disabled>Confirm Reservation</button>
+                <div id="reservationMessage" class="reservation_message" role="status" aria-live="polite"></div>
+            </form>
+        </section>
+    </main>
+</div>
+
+<script src="js/reservations-page.js"></script>
+<script src="js/session.js"></script>
+</body>
+</html>
